@@ -1,0 +1,1 @@
+Comparing the installed packages of 2 OS images.
